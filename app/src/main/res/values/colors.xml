@@ -1,0 +1,10 @@
+<resources>
+    <color name="bg_dark">#0F172A</color>
+    <color name="card_dark">#1E293B</color>
+    <color name="accent_gold">#F59E0B</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="red_player">#E53935</color>
+    <color name="green_player">#43A047</color>
+    <color name="yellow_player">#FBC02D</color>
+    <color name="blue_player">#1E88E5</color>
+</resources>
